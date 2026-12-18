@@ -1,0 +1,15 @@
+# Python environments
+.venv/
+.venv-*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Mac files
+.DS_Store
+
+# Research data - keep private unless publication is permitted
+data/
+output/
